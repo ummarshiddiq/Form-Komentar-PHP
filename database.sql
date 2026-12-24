@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS db_komentar
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE db_komentar;
+
+CREATE TABLE IF NOT EXISTS komentar (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    isi_komentar TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
