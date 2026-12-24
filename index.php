@@ -13,7 +13,7 @@
 
     <style>
         body {
-            background: #089437;
+            background: #54089b;
             font-family: Times New Roman, sans-serif;
         }
 
@@ -29,20 +29,20 @@
         }
 
         .card-header {
-            background: #087f80;
+            background: #097A05;
             color: white;
             padding: 20px;
             border-radius: 15px 15px 0 0 !important;
         }
 
         .btn-kirim {
-            background: #087f80;
+            background: #080A80;
             color: white;
             width: 100%;
         }
 
         .btn-kirim:hover {
-            background: #066566;
+            background: #07678D;
             color: white;
         }
 
@@ -61,7 +61,7 @@
 
         <div class="card-header">
             <h3 class="mb-0">Form Komentar</h3>
-            <small>Silakan tuliskan komentar Anda</small>
+            <small>Silahkan isi komentar anda di bawah ini</small>
         </div>
 
         <div class="card-body p-4">
@@ -71,7 +71,7 @@
                 <div class="mb-3">
 
                     <label for="nama" class="form-label">
-                        Nama
+                        Nama Lengkap
                     </label>
 
                     <input
@@ -79,7 +79,7 @@
                         class="form-control"
                         id="nama"
                         name="nama"
-                        placeholder="Masukkan nama Anda"
+                        placeholder="Masukkan nama lengkap anda"
                         maxlength="100"
                         required
                     >
@@ -97,7 +97,7 @@
                         id="isi_komentar"
                         name="isi_komentar"
                         rows="5"
-                        placeholder="Tuliskan komentar Anda..."
+                        placeholder="Tuliskan komentar anda"
                         required
                     ></textarea>
 
